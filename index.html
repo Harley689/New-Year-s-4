@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AKHOUYA AM MOHAMED ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--pink:#ffacd9;--purple:#bd9aff;--gold:#f5d99a}
+body{background:#090613;color:white;font-family:'Cairo',sans-serif;overflow-x:hidden;min-height:100vh}
+#stars,#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#stars{z-index:0}#fx{z-index:10}
+.aurora{position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at 20% 25%,#642c9950,transparent 55%),radial-gradient(ellipse at 80% 75%,#b52d7540,transparent 55%),radial-gradient(ellipse at 50% 50%,#22113c55,transparent 75%)}
+section{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:35px 18px}
+.container{width:100%;max-width:650px;text-align:center}
+.small{color:var(--gold);letter-spacing:3px;font-size:11px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(42px,11vw,85px);letter-spacing:3px;background:linear-gradient(120deg,#fff,#ffa9db,#c5a2ff,#f9e0a4);background-clip:text;-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 25px #dc8aff66)}
+.subtitle{color:#d4c3e5;margin:10px 0 25px;font-size:14px}
+.glass{background:linear-gradient(135deg,#ffffff16,#ffffff05);border:1px solid #ffffff27;border-radius:25px;padding:25px 20px;backdrop-filter:blur(18px);box-shadow:0 20px 60px #0005,inset 0 1px #ffffff20}
+.btn{background:linear-gradient(120deg,#c36ac2,#7549b5,#b75c9c);border:1px solid #ffc7e7;color:white;padding:13px 27px;border-radius:40px;font-family:inherit;font-weight:700;cursor:pointer;box-shadow:0 0 25px #c46dd455;transition:.3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 35px #d77bff88}
+.muted{color:#b9a9c9;font-size:12px}
+.scene{width:260px;height:260px;position:relative;margin:20px auto;perspective:900px}
+.planet{position:absolute;width:150px;height:150px;top:55px;left:55px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#ffc0e9 12%,#a45dc7 45%,#382052 80%);box-shadow:0 0 40px #d78dff99,0 0 100px #985aff55;animation:float 5s ease-in-out infinite}
+.ring{position:absolute;width:260px;height:90px;top:85px;left:0;border:2px solid #f2c8ff88;border-radius:50%;transform:rotate(-25deg);box-shadow:0 0 15px #db8bff88;animation:orbit 12s linear infinite}
+.ring:after{content:"";position:absolute;right:20px;top:5px;width:12px;height:12px;border-radius:50%;background:#ffe3ad;box-shadow:0 0 15px white}
+.moon{position:absolute;right:12px;top:0;font-size:43px;color:#ffe8b7;filter:drop-shadow(0 0 15px #ffe0a0)}
+.rose{position:absolute;bottom:4px;left:10px;font-size:38px;filter:drop-shadow(0 0 14px #ff8bbd)}
+@keyframes float{0%,100%{transform:translateY(0) rotateY(0)}50%{transform:translateY(-15px) rotateY(15deg)}}
+@keyframes orbit{to{transform:rotate(335deg)}}
+#main,#surprise,#final{display:none}
+.reveal{animation:reveal 1s ease both}
+@keyframes reveal{from{opacity:0;transform:translateY(25px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+.gift-area{width:170px;height:170px;margin:25px auto;display:grid;place-items:center}
+.gift{font-size:105px;cursor:pointer;display:inline-block;filter:drop-shadow(0 0 20px #ff8ccf);animation:gift 1.5s infinite;transition:.5s}
+.gift:hover{transform:scale(1.15) rotate(-8deg)}
+@keyframes gift{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.message{line-height:2.2;color:#eee0f7;font-size:15px;margin:17px 0;white-space:pre-line}
+.gold{color:var(--gold)}
+.divider{height:1px;background:linear-gradient(90deg,transparent,#e7b6ff,transparent);margin:22px 0}
+.music{position:fixed;z-index:20;bottom:20px;left:18px;border:1px solid #ffffff35;background:#24152fdd;color:white;padding:12px 18px;border-radius:40px;font-family:inherit;cursor:pointer;backdrop-filter:blur(12px)}
+.music.playing{border-color:#ffacd9;box-shadow:0 0 18px #ffacd955}
+.music span{color:#ffacd9}
+.footer{margin-top:28px;color:#a99bbd;font-size:11px}
+.typing{min-height:220px;white-space:pre-line}
+.cake{font-size:85px;filter:drop-shadow(0 0 20px #ff9bc9)}
+.newyear{font-family:'Playfair Display',serif;font-size:clamp(35px,9vw,55px);background:linear-gradient(90deg,#fff,#f7d18c,#ff9bd6);background-clip:text;-webkit-background-clip:text;color:transparent}
+.countdown{display:flex;justify-content:center;gap:12px;margin:22px 0;direction:ltr}
+.count-box{background:#ffffff0d;border:1px solid #ffffff20;border-radius:14px;padding:12px 10px;min-width:65px}
+.count-box strong{display:block;font-size:24px;color:#ffacd9}
+.count-box span{font-size:10px;color:#c6b4d6}
+.quote{color:#ffcae7;font-family:'Playfair Display',serif;font-size:20px;line-height:1.8;margin:20px 0}
+@media(max-width:400px){.glass{padding:20px 15px}.message{font-size:14px}.countdown{gap:6px}.count-box{min-width:58px;padding:10px 6px}}
+</style>
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+<canvas id="fx"></canvas>
+<div class="aurora"></div>
+
+<!-- INTRO -->
+<section id="intro">
+<div class="container reveal">
+
+<div class="small">✦ TO SOMEONE VERY SPECIAL ✦</div>
+<h1>AKHOUYA</h1>
+<p class="subtitle">More than family, closer than a brother. ❤️</p>
+
+<div class="scene">
+<div class="planet"></div>
+<div class="ring"></div>
+<div class="moon">☾</div>
+<div class="rose">🌹</div>
+</div>
+
+<div class="glass">
+<p class="gold">31 DECEMBER · NEW YEAR'S EVE</p>
+<h2 style="margin:13px 0">لشخص غالي عندي.. عمي محمد ❤️</h2>
+<p class="muted" style="margin-bottom:22px">مفاجأة صغيرة من قلبي، لشخص مكانته عندي كبيرة.</p>
+<button class="btn" onclick="startExperience()">ادخل يا عم محمد ✨</button>
+</div>
+
+<div class="footer">MADE WITH LOVE ♡</div>
+</div>
+</section>
+
+<!-- GIFT -->
+<section id="main">
+<div class="container reveal">
+
+<div class="small">MY DEAR AM MOHAMED</div>
+<h1 style="font-size:60px">Hey, Mohamed!</h1>
+<p class="subtitle">A little surprise for someone special ♡</p>
+
+<div class="scene">
+<div class="planet"></div>
+<div class="ring"></div>
+<div class="moon">☾</div>
+<div class="rose">🌹</div>
+</div>
+
+<div class="glass">
+<h2 class="gold">هدية صغيرة ليك يا عمي 🎁</h2>
+<p class="muted" style="margin-top:10px">افتح الهدية، فيه كلمتين من قلبي حابب أقولهملك.</p>
+
+<div class="gift-area">
+<div class="gift" onclick="openGift()">🎁</div>
+</div>
+
+<button class="btn" onclick="openGift()">افتح هديتك يا عم محمد ♡</button>
+</div>
+</div>
+</section>
+
+<!-- MESSAGE -->
+<section id="surprise">
+<div class="container reveal">
+
+<div class="small">FROM MY HEART TO YOURS</div>
+<h1 style="font-size:50px">For Mohamed ♡</h1>
+<p class="subtitle">A few words for someone close to my heart.</p>
+
+<div class="glass">
+<div style="font-size:55px">🌷</div>
+<h2 class="gold">كل سنة وإنت طيب يا عمي محمد ❤️</h2>
+<div class="divider"></div>
+
+<p class="message typing" id="typing"></p>
+
+<div style="font-size:28px;margin:20px">✨ 🌷 ✨</div>
+<button class="btn" onclick="showNewYear()">يلا نستقبل 2027 🎆</button>
+</div>
+</div>
+</section>
+
+<!-- FINAL -->
+<section id="final">
+<div class="container reveal">
+
+<div class="small">A NEW YEAR FULL OF GOOD THINGS</div>
+<h1 class="newyear">HELLO 2027</h1>
+<p class="subtitle">Wishing you happiness and beautiful days.</p>
+
+<div class="glass">
+
+<div class="cake">🎆</div>
+<h2 class="gold">Happy New Year, Am Mohamed! ❤️</h2>
+
+<div class="countdown" id="countdown">
+<div class="count-box"><strong id="days">00</strong><span>Days</span></div>
+<div class="count-box"><strong id="hours">00</strong><span>Hours</span></div>
+<div class="count-box"><strong id="minutes">00</strong><span>Minutes</span></div>
+<div class="count-box"><strong id="seconds">00</strong><span>Seconds</span></div>
+</div>
+
+<p class="message" id="finalMessage">يا عمي محمد ❤️
+
+كل سنة وإنت طيب وبخير، ويا رب السنة الجديدة تكون مليانة فرحة وراحة بال وصحة ليك.
+
+عاوزك تعرف إنك مش مجرد عمي بالنسبة لي، إنت شخص قريب مني جدًا، وبعتبرك زي أخ كبير ليا، وليك مكانة خاصة عندي.
+
+وجودك في حياتي حاجة بقدّرها، وربنا يديم المحبة والقرب بينا، ويفضل دايمًا بينا الود والضحكة الحلوة.
+
+ربنا يكرمك ويحققلك اللي نفسك فيه، ويبعد عنك أي تعب أو زعل، ويجعل أيامك كلها خير وسعادة.
+
+كل سنة وإنت طيب يا عمي محمد، وربنا يخليك لينا ويديمك في حياتنا. ❤️</p>
+
+<div class="divider"></div>
+
+<p class="quote">Some people are family,<br>but feel like a brother. ♡</p>
+
+<div style="font-size:35px">🎆 🎇 🎆</div>
+
+<p class="gold" style="margin-top:15px">
+ربنا يجعلها سنة حلوة عليك يا عمي محمد ❤️
+</p>
+
+<button class="btn" onclick="celebrate()">دعوة حلوة ليك ✨</button>
+
+</div>
+
+<div class="footer">MADE WITH LOVE FOR AM MOHAMED · 2027 ♡</div>
+</div>
+</section>
+
+<!-- MUSIC -->
+<audio id="music" loop preload="auto">
+<source src="./song.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music" id="musicBtn" onclick="toggleMusic()">
+<span>♫</span> Play Music
+</button>
+
+<script>
+
+// STARS
+const starsCanvas=document.getElementById('stars');
+const sc=starsCanvas.getContext('2d');
+const fx=document.getElementById('fx');
+const fc=fx.getContext('2d');
+
+let stars=[],particles=[];
+
+function resize(){
+starsCanvas.width=fx.width=innerWidth;
+starsCanvas.height=fx.height=innerHeight;
+}
+
+resize();
+window.addEventListener('resize',resize);
+
+for(let i=0;i<170;i++){
+stars.push({
+x:Math.random()*innerWidth,
+y:Math.random()*innerHeight,
+r:Math.random()*1.5+.3,
+phase:Math.random()*6,
+speed:Math.random()*.025
+});
+}
+
+function drawStars(){
+sc.clearRect(0,0,starsCanvas.width,starsCanvas.height);
+
+stars.forEach(s=>{
+s.phase+=s.speed;
+sc.globalAlpha=.25+Math.abs(Math.sin(s.phase))*.75;
+sc.fillStyle='#fff';
+sc.beginPath();
+sc.arc(s.x,s.y,s.r,0,Math.PI*2);
+sc.fill();
+});
+
+sc.globalAlpha=1;
+requestAnimationFrame(drawStars);
+}
+
+drawStars();
+
+// SOUND
+let audioContext;
+
+function sound(type){
+try{
+audioContext=audioContext||new(window.AudioContext||window.webkitAudioContext)();
+
+if(audioContext.state==='suspended')audioContext.resume();
+
+const oscillator=audioContext.createOscillator();
+const gain=audioContext.createGain();
+
+oscillator.connect(gain);
+gain.connect(audioContext.destination);
+
+const now=audioContext.currentTime;
+
+if(type==='click'){
+oscillator.type='sine';
+oscillator.frequency.setValueAtTime(650,now);
+oscillator.frequency.exponentialRampToValueAtTime(350,now+.08);
+gain.gain.setValueAtTime(.08,now);
+gain.gain.exponentialRampToValueAtTime(.001,now+.09);
+oscillator.start(now);
+oscillator.stop(now+.1);
+}
+
+if(type==='firework'){
+oscillator.type='sine';
+oscillator.frequency.setValueAtTime(700,now);
+oscillator.frequency.exponentialRampToValueAtTime(120,now+.5);
+gain.gain.setValueAtTime(.12,now);
+gain.gain.exponentialRampToValueAtTime(.001,now+.5);
+oscillator.start(now);
+oscillator.stop(now+.5);
+}
+
+}catch(e){}
+}
+
+// VIBRATION
+function vibrate(pattern=[60]){
+if(navigator.vibrate)navigator.vibrate(pattern);
+}
+
+// NAVIGATION
+function showSection(id){
+document.querySelectorAll('section').forEach(s=>s.style.display='none');
+document.getElementById(id).style.display='flex';
+
+window.scrollTo({top:0,behavior:'smooth'});
+sound('click');
+vibrate(45);
+}
+
+function startExperience(){
+showSection('main');
+}
+
+// GIFT
+let giftOpened=false;
+
+function openGift(){
+if(giftOpened)return;
+
+giftOpened=true;
+celebrate();
+vibrate([100,50,100]);
+
+setTimeout(()=>{
+showSection('surprise');
+typeMessage();
+},500);
+}
+
+// TYPING
+const message=`يا عمي محمد ❤️
+
+كل سنة وإنت طيب وبخير، ويا رب السنة الجديدة تكون مليانة فرحة وراحة بال وصحة ليك.
+
+عاوزك تعرف إنك مش مجرد عمي بالنسبة لي، إنت شخص قريب مني جدًا، وبعتبرك زي أخ كبير ليا، وليك مكانة خاصة عندي.
+
+وجودك في حياتي حاجة بقدّرها، وربنا يديم المحبة والقرب بينا، ويفضل دايمًا بينا الود والضحكة الحلوة.
+
+ربنا يكرمك ويحققلك اللي نفسك فيه، ويبعد عنك أي تعب أو زعل، ويجعل أيامك كلها خير وسعادة.
+
+كل سنة وإنت طيب يا عمي محمد، وربنا يخليك لينا ويديمك في حياتنا. ❤️
+
+HAPPY NEW YEAR 2027 🎆`;
+
+let typingStarted=false;
+
+function typeMessage(){
+if(typingStarted)return;
+
+typingStarted=true;
+
+const el=document.getElementById('typing');
+let i=0;
+
+function type(){
+if(i<message.length){
+el.textContent+=message[i++];
+setTimeout(type,32);
+}
+}
+
+type();
+}
+
+// NEW YEAR
+function showNewYear(){
+showSection('final');
+celebrate();
+vibrate([100,50,100,50,200]);
+}
+
+// COUNTDOWN - CAIRO
+function updateCountdown(){
+
+const target=new Date('2027-01-01T00:00:00+02:00').getTime();
+const distance=target-Date.now();
+
+if(distance<=0){
+document.getElementById('days').textContent='00';
+document.getElementById('hours').textContent='00';
+document.getElementById('minutes').textContent='00';
+document.getElementById('seconds').textContent='00';
+
+document.getElementById('countdown').innerHTML=
+'<p class="gold">✨ كل سنة وإنت طيب يا عمي محمد! 2027 ❤️</p>';
+
+return;
+}
+
+document.getElementById('days').textContent=
+String(Math.floor(distance/86400000)).padStart(2,'0');
+
+document.getElementById('hours').textContent=
+String(Math.floor(distance/3600000)%24).padStart(2,'0');
+
+document.getElementById('minutes').textContent=
+String(Math.floor(distance/60000)%60).padStart(2,'0');
+
+document.getElementById('seconds').textContent=
+String(Math.floor(distance/1000)%60).padStart(2,'0');
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+// MUSIC
+const audio=document.getElementById('music');
+const musicBtn=document.getElementById('musicBtn');
+
+let playing=false;
+audio.volume=.7;
+
+async function toggleMusic(){
+
+sound('click');
+vibrate(40);
+
+if(!playing){
+
+try{
+await audio.play();
+
+playing=true;
+musicBtn.innerHTML='<span>♫</span> Pause Music';
+musicBtn.classList.add('playing');
+
+}catch(error){
+
+console.error('Music Error:',error);
+
+alert('تعذر تشغيل الأغنية. تأكد من وجود song.mp3 بجانب index.html وأن الملف سليم.');
+
+}
+
+}else{
+
+audio.pause();
+playing=false;
+
+musicBtn.innerHTML='<span>♫</span> Play Music';
+musicBtn.classList.remove('playing');
+
+}
+}
+
+audio.addEventListener('ended',()=>{
+playing=false;
+musicBtn.innerHTML='<span>♫</span> Play Music';
+musicBtn.classList.remove('playing');
+});
+
+audio.addEventListener('error',()=>{
+console.error('Audio loading error:',audio.error);
+});
+
+// FIREWORKS
+function celebrate(){
+
+sound('firework');
+
+const colors=['#ffacd9','#d4a9ff','#ffe5a6','#ffffff','#c4efff'];
+
+for(let i=0;i<120;i++){
+
+const angle=Math.random()*Math.PI*2;
+const speed=Math.random()*5+2;
+
+particles.push({
+x:innerWidth/2+(Math.random()-.5)*150,
+y:innerHeight/2+(Math.random()-.5)*100,
+vx:Math.cos(angle)*speed,
+vy:Math.sin(angle)*speed,
+life:90+Math.random()*40,
+color:colors[Math.floor(Math.random()*colors.length)],
+size:Math.random()*2.5+1
+});
+
+}
+}
+
+function animateFX(){
+
+fc.clearRect(0,0,fx.width,fx.height);
+
+for(let i=particles.length-1;i>=0;i--){
+
+const p=particles[i];
+
+p.x+=p.vx;
+p.y+=p.vy;
+p.vy+=.025;
+p.vx*=.99;
+p.life--;
+
+fc.globalAlpha=Math.max(0,p.life/120);
+fc.fillStyle=p.color;
+
+fc.beginPath();
+fc.arc(p.x,p.y,p.size,0,Math.PI*2);
+fc.fill();
+
+if(p.life<=0)particles.splice(i,1);
+
+}
+
+fc.globalAlpha=1;
+requestAnimationFrame(animateFX);
+}
+
+animateFX();
+
+</script>
+</body>
+</html>
